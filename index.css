@@ -1,0 +1,12 @@
+.banner-animation {
+  animation: zoomIn 10s ease-in-out infinite alternate;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.1);
+  }
+}

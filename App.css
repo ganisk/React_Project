@@ -1,0 +1,28 @@
+/* Navbar transition */
+.transition-navbar {
+  transition: all 0.4s ease-in-out;
+}
+
+/* Active link styling */
+.nav-link.active-link {
+  border-bottom: 2px solid black;
+  color: #fff !important;
+}
+
+/* Hover effect */
+.nav-link:hover {
+  color: #ffd700 !important;
+  transition: 0.3s;
+}
+
+/* Transparent navbar text for initial state */
+.navbar.bg-transparent .nav-link {
+  color: #fff !important;
+}
+
+/* Mobile menu background */
+.navbar-collapse {
+  background-color: rgba(0, 123, 255, 0.85);
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
